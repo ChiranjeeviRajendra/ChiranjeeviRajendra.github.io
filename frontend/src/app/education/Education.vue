@@ -1,19 +1,19 @@
 <template>
   <section class="education" aria-label="Education">
     <article class="card">
-      <h2>Post Graduation</h2>
+      <h2>Master of Computer Application</h2>
       <dl>
-        <dt>Institute:</dt><dd>B.N. Bahadur Institute Of Management Sciences</dd>
-        <dt>Year:</dt><dd>2018</dd>
-        <dt>Score:</dt><dd>62%</dd>
+        <dt>University:</dt><dd>University Of Mysore</dd>
+        <dt>Year:</dt><dd>2024</dd>
+        <dt>Grade:</dt><dd>First Class with Distinction</dd>
       </dl>
     </article>
     <article class="card">
-      <h2>Under Graduation</h2>
+      <h2>Master of Business Administration</h2>
       <dl>
-        <dt>Institute:</dt><dd>Vidhya Ashram First Grade College</dd>
-        <dt>Year:</dt><dd>2016</dd>
-        <dt>Score:</dt><dd>76%</dd>
+        <dt>Institute:</dt><dd>B.N. Bahadur Institute Of Management Sciences</dd>
+        <dt>Year:</dt><dd>2018</dd>
+        <dt>Grade:</dt><dd>First Class</dd>
       </dl>
     </article>
   </section>
