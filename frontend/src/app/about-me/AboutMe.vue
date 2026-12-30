@@ -3,16 +3,15 @@ import { ref, useId } from 'vue'
 
 const id = useId()
 const activeTab = ref(0)
-const tabs = ['Formal Info', 'Informal Info']
+const tabs = ['Professional', 'Personal']
 const formalInfo = [
-  ['Name:', 'Chiranjeevi'],
+  ['Name:', 'Chiranjeevi Rajendra'],
   ['Gender:', 'Male'],
-  ['DOB:', '12-10-1993'],
   ['Marital status:', 'Single'],
-  ["Father's Name:", 'Rajendra K'],
-  ["Mother's Name:", 'Rajeshwari R'],
-  ['Residing Place:', 'Mysore'],
+  ['Residing Place:', 'Bengaluru, Karnataka, India'],
   ['Nationality:', 'Indian'],
+  ['Languages:', 'English, Hindi, Kannada, Tamil, Urdu'],
+  ['Profession', 'Senior Full-Stack AI Engineer'],
 ]
 
 function handleTabKey(event, index) {
@@ -51,7 +50,7 @@ function handleTabKey(event, index) {
         </div>
       </dl>
     </div>
-    <div :id="`${id}-panel-1`" :hidden="activeTab !== 1" role="tabpanel" :aria-labelledby="`${id}-tab-1`" class="card informal-info" tabindex="0">
+    <!-- <div :id="`${id}-panel-1`" :hidden="activeTab !== 1" role="tabpanel" :aria-labelledby="`${id}-tab-1`" class="card informal-info" tabindex="0">
       <strong>Hobbies</strong>
       <ul class="content-list">
         <li>Playing video games</li>
@@ -61,7 +60,7 @@ function handleTabKey(event, index) {
       <hr>
       <strong>etc</strong>
       <ul class="content-list"><li v-for="item in 5" :key="item">etc</li></ul>
-    </div>
+    </div> -->
   </section>
 </template>
 

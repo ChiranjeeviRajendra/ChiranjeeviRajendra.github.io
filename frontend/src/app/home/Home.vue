@@ -18,9 +18,7 @@ const sections = [
   <div class="home">
     <section class="card welcome">
       <h1>Welcome To My Portfolio</h1>
-      <p>Hi! This is Chiranjeevi, a Senior Software Engineer, not by destiny but by passion</p>
-      <p>This website is designed and built by me to showcase my passion
-        for learning technologies and also to endorse the digitalisation era</p>
+      <p>Hi! This is Chiranjeevi, a Senior Software Full Stack AI Engineer, not by destiny but by passion</p>
     </section>
     <div class="content-accordion home-sections">
       <Disclosure v-for="section in sections" :key="section.title" :title="section.title" :group="group">
