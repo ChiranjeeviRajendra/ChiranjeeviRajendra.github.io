@@ -14,7 +14,6 @@ const contacts = [
     <div class="card contact-intro">
       <p class="text-lead">I would love to talk to you about any new projects you may have or
         any of the services that I offer</p>
-      <p class="text-lead">You are one click away from connecting with a great developer</p>
     </div>
     <h2 class="contact-heading">Contact me via</h2>
     <ul class="contact-list">
